@@ -1,0 +1,13 @@
+{
+  "name": "@lazymac/domain-intel-worker",
+  "version": "1.0.0",
+  "description": "WHOIS, DNS, SSL, reputation, phishing detection for any domain",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  }
+}
